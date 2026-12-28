@@ -1,0 +1,3 @@
+streamlit
+# Installs the framework used to create
+# and run the web application.
